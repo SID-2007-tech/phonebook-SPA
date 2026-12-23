@@ -1,0 +1,1 @@
+DELETE "http://loaclhost/persons/api/5"
